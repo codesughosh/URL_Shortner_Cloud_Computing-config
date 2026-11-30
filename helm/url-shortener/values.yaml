@@ -25,7 +25,7 @@ service:
 # Application config, rendered into a ConfigMap. Changing a value here rolls
 # the pods without rebuilding the image -- worth demonstrating.
 config:
-  baseUrl: "http://url-shortener.local"
+  baseUrl: "http://localhost:8080"
 
 resources:
   requests:
