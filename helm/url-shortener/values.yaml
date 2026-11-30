@@ -51,7 +51,7 @@ probes:
 
 # Set to true once kube-prometheus-stack is installed in the cluster.
 serviceMonitor:
-  enabled: false
+  enabled: true
   interval: 15s
 
 autoscaling:
