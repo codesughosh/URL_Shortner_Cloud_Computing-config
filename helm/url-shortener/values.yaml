@@ -21,7 +21,6 @@ service:
   type: ClusterIP
   port: 80
   targetPort: 8000
-  sessionAffinity: true
 
 # Application config, rendered into a ConfigMap. Changing a value here rolls
 # the pods without rebuilding the image -- worth demonstrating.
