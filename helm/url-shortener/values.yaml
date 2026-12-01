@@ -10,7 +10,7 @@ replicaCount: 2            # >1 so rolling updates are actually observable
 
 image:
   repository: ghcr.io/codesughosh/url_shortner_cloud_computing
-  tag: "0b46912"
+  tag: "af33d41"
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
